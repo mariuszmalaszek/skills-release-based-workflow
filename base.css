@@ -139,3 +139,9 @@ table {
 canvas {
   background-color: black;
 }
+
+/* Set the page background to black */
+body {
+    background-color: black;
+}
+
